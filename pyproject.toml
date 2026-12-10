@@ -1,0 +1,17 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "permafrost-rod"
+version = "1.0.0"
+description = "Batch-invariant micro-batch gradient accumulation and thermal conductance decay assessment for permafrost embankment thermosyphon arrays"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+permafrost-rod = "permafrost_rod.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
